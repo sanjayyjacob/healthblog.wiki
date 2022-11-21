@@ -1,1 +1,1 @@
-![apollo prohealth](https://lh3.googleusercontent.com/hzjRDWogeM9fdGYmUm5iXhnfDnfxgsS1olGp0bBz-grblzsv1xIU2mmZI8Pq3GemWhH9BBjf6AQhsx5aCDnoB6Aob61GXV-qx7ZGIchs79QuhV_oamBHBsE3vutmwZ2N_007PAeat63NmhITSUNP4g4JMzVvVQ8tgbQZV-Lo5chg76it5dGOgikEcsl-DWT0=w1280)
+![Being fit vs healthy - Apollo ProHealth](https://user-images.githubusercontent.com/112388454/202972841-4af6763a-6a33-409f-a489-accaa58bb678.png)
