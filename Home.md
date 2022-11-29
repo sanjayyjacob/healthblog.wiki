@@ -1,4 +1,6 @@
 AN INCREASING NUMBER OF HEART ATTACKS AT YOUNGER AGE 
+
+
 Indians have one of the highest rates of [heart-related illness](https://www.google.com/url?q=https%3A%2F%2Fhealthlibrary.askapollo.com%2Fheart-disease-types-symptoms-and-treatment%2F&sa=D&sntz=1&usg=AOvVaw3utRimfPEvfAisrLox02_Q) in the world with a fifth of worldwide deaths from a heart condition. Compared to others, the Indians are 3-20 times at higher risk of developing cardiac diseases. While the Western population witness twenty-three percent of deaths because of cardiovascular disease and stroke before seventy years aged, it's a banging fifty-two percent among Indians. 
 
 
