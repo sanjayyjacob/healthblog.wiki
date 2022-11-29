@@ -51,4 +51,4 @@ The seeds of cardiovascular disease are seeded at an early, young age. Thus, as 
 
  
 
-A strategy to stop cardiovascular diseases long before their onset is more cost-effective than providing interventions at a stage once the disease has already set in. Consult an expert [Cardiologist](https://www.google.com/url?q=https%3A%2F%2Fvirtualconsult.askapollo.com%2Fonline-doctors-consultation%2F&sa=D&sntz=1&usg=AOvVaw0U4q3FT40UGhVRO_msAvfL) at Ask Apollo by booking an appointment. Visit Apollo ProHealth’s [Heart day](https://www.google.com/url?q=https%3A%2F%2Fwww.askapollo.com%2Fhealthy-heart%2Fhome.aspx&sa=D&sntz=1&usg=AOvVaw1dJcXC-v5rNnQYd7eWWFP2) Page for more info.
+A strategy to stop cardiovascular diseases long before their onset is more cost-effective than providing interventions at a stage once the disease has already set in. Consult an expert [Cardiologist](https://www.apollo247.com/apollo-prohealth) at Ask Apollo by booking an appointment. Visit Apollo ProHealth’s [website](https://www.apollo247.com/apollo-prohealth) for more info.
