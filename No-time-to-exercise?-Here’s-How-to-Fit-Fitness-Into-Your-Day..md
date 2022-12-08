@@ -1,6 +1,7 @@
-We are all aware of the advantages of exercise. But it is usually overlooked in our everyday routine, and we blame it on a lack of time. What if we could include exercise into our hectic daily routines? If you believe it is impossible, reconsider; you may be mistaken.
+We are all aware of the advantages of exercise. But it is usually overlooked in our everyday routine, and we blame it on a lack of time. What if we could include exercise in our hectic daily routines? If you believe it is impossible, reconsider; you may be mistaken.
 
 ![image](https://user-images.githubusercontent.com/112388454/206367830-cd8ac2b6-9e10-4905-b20f-bf26cf58fef6.png)
+
 Rise, shine, and stretch: Don’t start finishing your to-do list for the day as soon as you wake up. Stretch a little and include a short fitness program. As a result, you may start your day on a happy note.
 
 Tensing muscles: Try tensing muscles while sitting at your workstation. Tighten your abdominal muscles for a few seconds and then relax. Repeat this several times. Similarly, sit in your chair with your hands beneath your seat, pull the seat up with both hands, and hold for a few seconds before releasing your hand.
